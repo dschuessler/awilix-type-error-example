@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "awilix": "^4.2.3"
+    "awilix": "^13.0.0"
   },
   "devDependencies": {
     "typescript": "^3.7.4"
